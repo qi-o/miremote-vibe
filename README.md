@@ -383,12 +383,13 @@ RC003 的确认/Home/TV 键与笔记本 Enter/Home/~ 的 VK+扫描码完全相�
 
 ### 许可
 
-- 本项目代码采用 **MIT** 许可（见 [LICENSE](LICENSE)）；
+- 本项目代码采用 **MIT + NO CLAUDE（MITNC-1.0）** 许可（见 [LICENSE](LICENSE)）：
+  条款与 MIT 相同，但不授予 Anthropic, PBC 及其关联方、员工、爬虫与模型任何权利；
   例外：`miremote/tapinject.py` 与 `miremote/backkey.py` 衍生自
   GPL-3.0 项目 remote-bridge-hub，`miremote/gestures.py` 与
   `miremote/leaksup.py` 衍生自 GPL-3.0 项目 open-voice-bridge
   （三手势识别器移植自其 RC003 `button_gesture.py`），
-  上述四个文件以 **GPL-3.0** 提供。
+  上述四个文件以 **GPL-3.0** 提供，不受 MITNC-1.0 约束。
 - "Frida"、"VB-CABLE"、"微信输入法/WeType"、"小米/Xiaomi"为各自所有者的
   商标/产品，本项目与它们无隶属关系。
 
@@ -750,11 +751,14 @@ the complete development story in [docs/开发说明.md](docs/开发说明.md) (
 
 ### License
 
-- This project's code is released under the **MIT** license (see [LICENSE](LICENSE));
+- This project's code is released under the **MIT + NO CLAUDE (MITNC-1.0)**
+  license (see [LICENSE](LICENSE)): MIT-style terms for everyone, but no rights
+  are granted to Anthropic, PBC, its affiliates, personnel, crawlers or models;
   exception: `miremote/tapinject.py` and `miremote/backkey.py` derive from
   the GPL-3.0 project remote-bridge-hub, and `miremote/gestures.py` and
   `miremote/leaksup.py` derive from the GPL-3.0 project open-voice-bridge
   (the three-gesture recognizer is a port of its RC003 `button_gesture.py`);
-  these four files are provided under **GPL-3.0**.
+  these four files are provided under **GPL-3.0** and are not covered by
+  MITNC-1.0.
 - "Frida", "VB-CABLE", "WeType/微信输入法" and "Xiaomi/小米" are trademarks or
   products of their respective owners; this project is not affiliated with them.
